@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Multi-Tenant Company Dashboard
 
 A full-stack web application with role-based access control, company-based theming, and hierarchical module permissions.
@@ -269,3 +270,6 @@ For issues and questions, please open an issue in the GitHub repository.
 ---
 
 **Made with ❤️ for educational purposes**
+=======
+# companies-RandyLagdaan-Project
+>>>>>>> b1f6fcb53706bd85d9c21469ab28e7f4f34e7486
