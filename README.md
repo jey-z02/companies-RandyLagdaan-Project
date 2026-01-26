@@ -254,7 +254,7 @@ This project is licensed under the MIT License.
 
 ## 👥 Authors
 
-- Lachel03 - [GitHub Profile](https://github.com/lachel03)  
+- jey-z02
 
 ## 🙏 Acknowledgments
 
